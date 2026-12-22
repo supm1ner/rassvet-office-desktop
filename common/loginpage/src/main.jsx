@@ -2,6 +2,7 @@ import { render } from "solid-js/web";
 import App from "./app.jsx";
 import "../noconnect/styles.css";
 import "./services/noconnect-init.js";
+import "./rassvet-branding.js";
 import { initLocale } from "./services/l10n";
 import { initDisplay } from "./services/display";
 import { onNativeMessage, dropOfficeFiles, openLocal } from "./sdk";

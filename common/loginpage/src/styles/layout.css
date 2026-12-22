@@ -7,6 +7,7 @@
 @import "./themes/colors_contrast_dark.css";
 @import "./themes/colors_classic.css";
 @import "./components/loader.css";
+@import "./themes/rassvet.css";
 
 * {
   box-sizing: border-box;

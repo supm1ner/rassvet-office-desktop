@@ -1,5 +1,12 @@
 # ONLYOFFICE desktop apps: Frontend
 
+> **Rassvet Office — community fork.** This repository is a fork of ONLYOFFICE
+> desktop-apps, rebranded and restyled as **Rassvet Office** with the palette
+> from [rassvet.xyz](https://rassvet.xyz). Upstream code remains Copyright (C)
+> Ascensio System SIA and licensed under **AGPL-3.0-only**; see
+> [LICENSE](LICENSE). This fork is not affiliated with or endorsed by Ascensio
+> System SIA. See [RASSVET.md](RASSVET.md) for fork-specific notes.
+
 <p align="center">  
   <a href="https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=GitHubDesktopFrontend"><img alt="Download" src="https://img.shields.io/badge/Download-Latest%20Version-blue?style=for-the-badge&logo=onlyoffice"></a>  
   <a href="https://github.com/ONLYOFFICE/DesktopEditors/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ONLYOFFICE/DesktopEditors?style=for-the-badge"></a>  

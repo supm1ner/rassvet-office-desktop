@@ -1,0 +1,332 @@
+/* Rassvet Office — start window theme
+ * Palette: https://rassvet.xyz (light + dark tokens)
+ * Original code: Copyright (C) Ascensio System SIA, AGPL-3.0-only.
+ */
+:root,
+:root .theme-white,
+:root .theme-light,
+:root .theme-light-modern,
+:root .theme-gray,
+:root .theme-classic-light,
+.theme-white,
+.theme-light,
+.theme-light-modern,
+.theme-gray,
+.theme-classic-light {
+  --background-normal: #f6f7fc;
+  --background-normal-element: #f7f9fe;
+  --background-normal-element-light: #f7f9fe;
+  --background-tabbar: #f6f7fc;
+  --background-primary-button: #6b42e8;
+  --background-scroll-thumb: #dfe3f3;
+  --background-action-panel: #ffffff;
+  --background-icon-normal: #0e1124;
+  --background-accent-button: #6b42e8;
+  --background-scrim: rgba(14, 17, 36, 0.35);
+  --highlight-button-hover: #edf0fa;
+  --highlight-button-pressed: #e3e8f6;
+  --highlight-button-pressed-hover: #d8def2;
+  --highlight-primary-button-hover: #5731d4;
+  --highlight-primary-button-pressed: #4a28be;
+  --highlight-accent-button-hover: #5731d4;
+  --highlight-accent-button-pressed: #4a28be;
+  --highlight-header-button-hover: rgba(18, 22, 54, 0.06);
+  --highlight-text-select: #c7b5ff;
+  --highlight-scroll-thumb-hover: #c4cce6;
+  --highlight-scroll-track-hover: rgba(18, 22, 54, 0.04);
+  --highlight-sidebar-item-pressed: rgba(107, 66, 232, 0.10);
+  --highlight-toolbar-tab-underline-document: #6b42e8;
+  --border-tabbar: rgba(18, 22, 54, 0.10);
+  --border-divider: rgba(18, 22, 54, 0.10);
+  --border-regular-control: rgba(18, 22, 54, 0.18);
+  --border-control-focus: #6b42e8;
+  --border-error: #b91c1c;
+  --border-sidebar: rgba(18, 22, 54, 0.08);
+  --border-sidebar-item: transparent;
+  --border-sidebar-icon: transparent;
+  --border-radius-sidebar-item: 12px;
+  --border-radius-sidebar-item-icon: 7px;
+  --border-radius-list-files-item: 10px;
+  --text-normal: #0e1124;
+  --text-normal-pressed: #0e1124;
+  --text-secondary: #525978;
+  --text-tertiary: #838ba8;
+  --text-link: #5933d6;
+  --text-inverse: #ffffff;
+  --text-contrast-background: #ffffff;
+  --text-negative: #b91c1c;
+  --icon-normal: #2a2f52;
+  --icon-blue: #5933d6;
+  --icon-success: #15803d;
+  --disabled-element-opacity: 0.4;
+  --theme-inverted-image-filter: none;
+  --shadow-sidebar-item-pressed: 0 4px 16px -6px rgba(107, 66, 232, 0.28);
+  --layout-list-items-gap: 2px;
+  --action-active-font-weight: 600;
+  --chb-check-mark-background: #ffffff;
+  --chb-background-normal: #ffffff;
+  --chb-background-checked: #6b42e8;
+  --chb-border-normal: rgba(18, 22, 54, 0.18);
+  --chb-border-checked: #6b42e8;
+  --font-family-base: "Golos Text", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root .theme-dark,
+:root .theme-dark-modern,
+:root .theme-type-dark,
+:root .theme-night,
+:root .theme-contrast-dark,
+.theme-dark,
+.theme-dark-modern,
+.theme-type-dark,
+.theme-night,
+.theme-contrast-dark {
+  --background-normal: #090b14;
+  --background-normal-element: #171b30;
+  --background-normal-element-light: #171b30;
+  --background-tabbar: #0d1020;
+  --background-primary-button: #825bf6;
+  --background-scroll-thumb: #1f2540;
+  --background-action-panel: #111424;
+  --background-icon-normal: #f4f6ff;
+  --background-accent-button: #825bf6;
+  --background-scrim: rgba(3, 5, 12, 0.68);
+  --highlight-button-hover: #1f2540;
+  --highlight-button-pressed: #2a3152;
+  --highlight-button-pressed-hover: #333b60;
+  --highlight-primary-button-hover: #9b7bf9;
+  --highlight-primary-button-pressed: #7e5bf6;
+  --highlight-accent-button-hover: #9b7bf9;
+  --highlight-accent-button-pressed: #7e5bf6;
+  --highlight-header-button-hover: rgba(148, 163, 224, 0.10);
+  --highlight-text-select: #6b4ad6;
+  --highlight-scroll-thumb-hover: #2a3152;
+  --highlight-scroll-track-hover: rgba(148, 163, 224, 0.06);
+  --highlight-sidebar-item-pressed: rgba(130, 91, 246, 0.18);
+  --highlight-toolbar-tab-underline-document: #a864f5;
+  --border-tabbar: rgba(148, 163, 224, 0.14);
+  --border-divider: rgba(148, 163, 224, 0.14);
+  --border-regular-control: rgba(148, 163, 224, 0.25);
+  --border-control-focus: #825bf6;
+  --border-error: #f87171;
+  --border-sidebar: rgba(148, 163, 224, 0.10);
+  --border-sidebar-item: transparent;
+  --border-sidebar-icon: transparent;
+  --border-radius-sidebar-item: 12px;
+  --border-radius-sidebar-item-icon: 7px;
+  --border-radius-list-files-item: 10px;
+  --text-normal: #f4f6ff;
+  --text-normal-pressed: #f4f6ff;
+  --text-secondary: #a0a8cb;
+  --text-tertiary: #7880a4;
+  --text-link: #b39cf8;
+  --text-inverse: #ffffff;
+  --text-contrast-background: #ffffff;
+  --text-negative: #f87171;
+  --icon-normal: #d6dcf5;
+  --icon-blue: #b39cf8;
+  --icon-success: #4ade80;
+  --disabled-element-opacity: 0.35;
+  --theme-inverted-image-filter: invert(1);
+  --shadow-sidebar-item-pressed: 0 4px 18px -6px rgba(0, 0, 0, 0.65);
+  --layout-list-items-gap: 2px;
+  --action-active-font-weight: 600;
+  --chb-check-mark-background: #090b14;
+  --chb-background-normal: #111424;
+  --chb-background-checked: #825bf6;
+  --chb-border-normal: rgba(148, 163, 224, 0.25);
+  --chb-border-checked: #825bf6;
+  --font-family-base: "Golos Text", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+ * Rassvet Office — start window polish
+ * ------------------------------------------------------------------------- */
+:root,
+:root .theme-white,
+:root .theme-light,
+:root .theme-light-modern,
+:root .theme-gray,
+:root .theme-classic-light,
+.theme-white,
+.theme-light,
+.theme-light-modern,
+.theme-gray,
+.theme-classic-light {
+  --rassvet-accent: #6b42e8;
+  --rassvet-accent-soft: rgba(107, 66, 232, 0.10);
+  --rassvet-accent-ring: rgba(107, 66, 232, 0.22);
+  --rassvet-grad: linear-gradient(120deg, #933ce0, #6b42e8 34%, #287cf0 70%, #0cc2d4);
+  --rassvet-tint-grad: linear-gradient(135deg, rgba(147, 60, 224, 0.07), rgba(40, 124, 240, 0.05) 50%, rgba(12, 194, 212, 0.08));
+  --rassvet-glow-1: rgba(147, 60, 224, 0.10);
+  --rassvet-glow-2: rgba(12, 194, 212, 0.10);
+  --rassvet-card-shadow: 0 4px 16px -4px rgba(24, 30, 74, 0.10), 0 1px 3px rgba(14, 17, 36, 0.06);
+  --rassvet-card-shadow-hover: 0 16px 32px -16px rgba(107, 66, 232, 0.35), 0 2px 6px rgba(14, 17, 36, 0.08);
+}
+:root .theme-dark,
+:root .theme-dark-modern,
+:root .theme-type-dark,
+:root .theme-night,
+:root .theme-contrast-dark,
+.theme-dark,
+.theme-dark-modern,
+.theme-type-dark,
+.theme-night,
+.theme-contrast-dark {
+  --rassvet-accent: #825bf6;
+  --rassvet-accent-soft: rgba(130, 91, 246, 0.16);
+  --rassvet-accent-ring: rgba(130, 91, 246, 0.30);
+  --rassvet-grad: linear-gradient(120deg, #a864f5, #7e5bf6 34%, #3b91ff 70%, #22d3ee);
+  --rassvet-tint-grad: linear-gradient(135deg, rgba(168, 100, 245, 0.12), rgba(59, 145, 255, 0.08) 50%, rgba(34, 211, 238, 0.10));
+  --rassvet-glow-1: rgba(130, 91, 246, 0.20);
+  --rassvet-glow-2: rgba(34, 211, 238, 0.12);
+  --rassvet-card-shadow: 0 4px 16px -4px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.45);
+  --rassvet-card-shadow-hover: 0 18px 36px -16px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(130, 91, 246, 0.25);
+}
+
+body,
+input,
+button {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.005em;
+}
+::selection { background: #c7b5ff; color: #0e1124; }
+.theme-night ::selection, .theme-dark ::selection, .theme-type-dark ::selection { background: #6b4ad6; color: #fff; }
+
+#wrap {
+  background:
+    radial-gradient(1100px 620px at 92% -12%, var(--rassvet-glow-1), transparent 62%),
+    radial-gradient(900px 520px at -8% 112%, var(--rassvet-glow-2), transparent 58%),
+    var(--background-normal) !important;
+}
+#root { background: transparent !important; }
+
+/* Startup loader */
+#loading-mask {
+  background:
+    radial-gradient(900px 420px at 80% 30%, var(--rassvet-glow-1), transparent 65%),
+    radial-gradient(700px 360px at 20% 70%, var(--rassvet-glow-2), transparent 65%),
+    var(--background-normal) !important;
+}
+.loader-page .roller div:after {
+  background: var(--rassvet-accent) !important;
+}
+
+.col-center > div {
+  border-radius: 14px !important;
+  border: 1px solid var(--border-divider);
+  box-shadow: 0 18px 48px -28px rgba(24, 30, 74, 0.28);
+}
+.theme-night .col-center > div,
+.theme-dark .col-center > div { box-shadow: 0 18px 48px -24px rgba(0, 0, 0, 0.75); }
+
+/* Sidebar */
+.tool-menu > .menu-item:not(.separator):not(.devider) a,
+.tool-menu > .menu-item:not(.separator):not(.devider) .menu-btn {
+  border-radius: var(--border-radius-sidebar-item, 12px);
+  transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+.tool-menu > .menu-item:not(.separator):not(.devider) a:hover,
+.tool-menu > .menu-item:not(.separator):not(.devider) .menu-btn:hover {
+  color: var(--text-link);
+  background-color: var(--highlight-button-hover);
+}
+.tool-menu > .menu-item:not(.separator):not(.devider) a.selected,
+.tool-menu > .menu-item:not(.separator):not(.devider) .menu-btn.selected {
+  background-color: var(--rassvet-accent-soft) !important;
+  color: var(--text-link) !important;
+  box-shadow: inset 0 0 0 1px var(--rassvet-accent-ring), var(--shadow-sidebar-item-pressed);
+}
+.tool-menu > .menu-item.separator { border-bottom-color: var(--border-divider); opacity: 0.9; }
+
+/* Home */
+.cnt-title h1 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: -0.025em;
+  background: linear-gradient(100deg, var(--text-normal) 30%, var(--text-link));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.list-section-title { font-weight: 650; letter-spacing: -0.02em; }
+
+/* Document tiles */
+.doc-type-item {
+  border-radius: 14px !important;
+  border: 1px solid var(--border-divider);
+  background: var(--rassvet-tint-grad), var(--background-normal-element-light) !important;
+  box-shadow: var(--rassvet-card-shadow);
+  transition: transform 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+.doc-type-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--rassvet-accent-ring);
+  box-shadow: var(--rassvet-card-shadow-hover);
+}
+.doc-type-item:active { transform: translateY(0); }
+.doc-type-item .title { font-weight: 600; }
+.doc-type-item .icon { filter: drop-shadow(0 6px 10px rgba(24, 30, 74, 0.16)); }
+
+/* Drop zone */
+.file-drop-zone {
+  border-radius: 16px !important;
+  border: 1.5px dashed var(--rassvet-accent-ring) !important;
+  background: var(--rassvet-tint-grad);
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+.file-drop-zone:hover { border-color: var(--rassvet-accent) !important; }
+
+/* Recent files */
+.file-list-head {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+}
+.file-list-body .row {
+  border-radius: 10px !important;
+  border: 1px solid transparent;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+.file-list-body .row:hover {
+  border-color: var(--border-divider);
+}
+.file-list-body .row:nth-child(even) { background: transparent; }
+.file-list-body .row:hover { background: var(--highlight-button-hover); }
+
+/* Buttons & inputs */
+button, [role="button"], a {
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+input:focus-visible, button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
+  outline: 2px solid var(--border-control-focus);
+  outline-offset: 2px;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border-regular-control);
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-preview-select, var(--rassvet-accent));
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+
+/* About dialog: show the Rassvet mark instead of the stock logo sprite */
+.about-logo .ver-logo:has(use[href="#idx-logo"]) {
+  background: url("./rassvet-logo.png") center / contain no-repeat;
+  color: transparent;
+}
+.about-logo .ver-logo use[href="#idx-logo"] { opacity: 0; }
+.about-dialog { border-radius: 18px !important; }
+.about-link { color: var(--text-link); }
+
